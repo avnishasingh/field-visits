@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Field Visits",
+    "slug": "field-visits",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-status-bar",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Field Visits uses the camera to attach a photo of the shop front to a visit."
+        }
+      ]
+    ]
+  }
+}
