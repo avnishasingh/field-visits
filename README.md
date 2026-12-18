@@ -8,6 +8,12 @@ Built with Expo (React Native) and TypeScript.
 - Visits are saved on the phone first, so they survive a restart and a dropped network.
 - Sync goes to a fake in-app server. Failures are retried with backoff.
 
+## Screenshots
+
+| Today | Log a visit |
+| --- | --- |
+| <img src="screenshots/today.png" width="260"> | <img src="screenshots/log-visit.png" width="260"> |
+
 ## Run it
 
 ```bash
@@ -42,8 +48,8 @@ overlap, a visit saved during a sync not being lost, photo path persisting, and 
 
 ## Where I stopped
 
-Core and both stretches (photo, tests) are done. Screen recording: <add link here>.
-Not done: tested on a real phone only through the checks above (typecheck, tests, Android bundle build).
+Core and both stretches (photo and tests) are done. I skipped the screen recording.
+I tested it on a real iPhone with Expo Go: logging visits, switching to "no signal", and watching them sync after it came back.
 
 ## What I'd change next
 
